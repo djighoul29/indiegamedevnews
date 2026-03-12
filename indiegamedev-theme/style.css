@@ -1,0 +1,89 @@
+/*
+Theme Name: Indie Game Dev News Theme
+Author: Oleksii Ivanyshyn
+Description: Custom WordPress theme for a game dev news website.
+Version: 1.0
+Text Domain: indiegamedev-theme
+*/
+
+/* Pagination for archives */
+
+.pagination {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.pagination a {
+    margin: 0 5px;
+    padding: 10px 15px;
+    border: 1px solid #ddd;
+    text-decoration: none;
+    color: #007bff;
+}
+
+.pagination a:hover {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Contact Form 7 styles */
+
+.wpcf7-form input[type="text"],
+.wpcf7-form input[type="email"],
+.wpcf7-form textarea {
+    width: 100%;
+    padding: .375rem .75rem;
+    font-size: 1rem;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.wpcf7-form input[type="submit"] {
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    padding: .375rem .75rem;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.wpcf7-form input[type="submit"]:hover {
+    background-color: #0056b3;
+}
+
+.wp-block-latest-posts a {
+    text-decoration: none;
+    color: #000;
+}
+
+.wp-block-latest-posts a:hover {
+    text-decoration: none;
+    color: #0d6efd;
+}
+
+.lcp_catlist {
+    list-style: none;
+    padding-left: 0;
+}
+
+.lcp_catlist li {
+    padding-left: 0;
+}
+
+.lcp_catlist li a {
+    text-decoration: none;
+    color: #000;
+}
+
+.lcp_catlist li a:hover {
+    text-decoration: none;
+    color: #0d6efd;
+}
+
+.card img {
+    width: 500px;
+    object-fit: cover;
+    border-radius: 0 !important;
+}
